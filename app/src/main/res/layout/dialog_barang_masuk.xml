@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pilih Barang *"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:textColor="#555"
+        android:layout_marginBottom="4dp" />
+
+    <Spinner
+        android:id="@+id/spRestokBarang"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_spinner_clean"
+        android:popupBackground="#FFFFFF"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jumlah Barang Masuk *"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:textColor="#555"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etRestokJumlah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Contoh: 5"
+        android:inputType="number"
+        android:padding="10dp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Keterangan (Opsional)"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:textColor="#555"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etRestokKeterangan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Contoh: Pembelian supplier / restok bulanan"
+        android:padding="10dp" />
+
+</LinearLayout>

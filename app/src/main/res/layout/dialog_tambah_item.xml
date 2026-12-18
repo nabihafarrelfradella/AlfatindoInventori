@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pilih Barang (per Kode Unit)"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A2E"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ketik nama atau kode unit barang"
+        android:textSize="11sp"
+        android:textColor="#888"
+        android:layout_marginBottom="6dp" />
+
+    <AutoCompleteTextView
+        android:id="@+id/acDialogBarang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Contoh: Router atau BRG-001-01"
+        android:completionThreshold="1"
+        android:inputType="textNoSuggestions"
+        android:imeOptions="actionDone"
+        android:layout_marginBottom="8dp"
+        android:padding="10dp"
+        android:background="@android:drawable/editbox_background"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Setiap pilihan mewakili 1 unit fisik. Untuk membawa lebih dari 1 unit, tambahkan lagi."
+        android:textSize="11sp"
+        android:textColor="#5A67D8"
+        android:background="#EEF0FF"
+        android:padding="8dp"/>
+
+    <EditText
+        android:id="@+id/etDialogJumlah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:inputType="number"
+        android:enabled="false"
+        android:visibility="gone"/>
+
+</LinearLayout>

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Form Tambah Barang"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A2E"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lengkapi detail barang untuk ditambahkan ke gudang"
+            android:textSize="13sp"
+            android:textColor="#888"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Kode Barang -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kode Barang"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#555"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/etKodeBarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kode akan otomatis terisi"
+            android:enabled="false"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:textColor="#999"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Nama Barang -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Barang *"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#555"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/etNamaBarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: Tangga Lipat / Router Mikrotik"
+            android:padding="10dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Satuan Barang -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Satuan Barang *"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#555"
+            android:layout_marginBottom="4dp"/>
+
+        <Spinner
+            android:id="@+id/spSatuanBarang"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_spinner_clean"
+            android:popupBackground="#FFFFFF"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Merk Barang -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Merk Barang (Opsional)"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#555"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/etMerkBarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: Mikrotik, TP-Link, Krisbow"
+            android:padding="10dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Jumlah Stok -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jumlah Stok Awal *"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#555"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/etStokBarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: 10"
+            android:inputType="number"
+            android:padding="10dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Section Foto -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Foto Barang (Opsional)"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#555"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvFotoStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Belum ada foto dipilih"
+            android:textSize="12sp"
+            android:textColor="#888"
+            android:gravity="center"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Preview Foto -->
+        <ImageView
+            android:id="@+id/ivPreviewBarang"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_gravity="center_horizontal"
+            android:scaleType="centerCrop"
+            android:background="#ECECEC"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone" />
+
+        <!-- Tombol Pilih Foto -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btnPilihFotoBarang"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Kamera"
+                android:drawableStart="@drawable/ic_camera"
+                android:drawablePadding="6dp"
+                android:backgroundTint="#6C757D"
+                android:textColor="#FFF"
+                android:layout_marginEnd="6dp"/>
+
+            <Button
+                android:id="@+id/btnGaleriBarang"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Galeri"
+                android:drawableStart="@drawable/ic_gallery"
+                android:drawablePadding="6dp"
+                android:backgroundTint="#5A67D8"
+                android:textColor="#FFF"
+                android:layout_marginStart="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Alert hapus foto -->
+        <Button
+            android:id="@+id/btnHapusFotoBarang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Hapus Foto"
+            android:drawableStart="@drawable/ic_close"
+            android:drawablePadding="6dp"
+            android:backgroundTint="#DC3545"
+            android:textColor="#FFF"
+            android:textSize="12sp"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Tombol Simpan -->
+        <Button
+            android:id="@+id/btnSimpanBarang"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Simpan Barang ke Gudang"
+            android:drawableStart="@drawable/ic_save"
+            android:drawablePadding="8dp"
+            android:backgroundTint="#007BFF"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

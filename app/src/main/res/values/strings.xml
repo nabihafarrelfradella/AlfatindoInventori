@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Alfatindo Inventori</string>
+    <item name="containerForm" type="id" />
+    <item name="spinnerBarang" type="id" />
+    <item name="etJumlahBarang" type="id" />
+    <item name="spinnerTeknisi" type="id" />
+</resources>

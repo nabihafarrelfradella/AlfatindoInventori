@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvLabelEditKode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kode Barang (Unique)"
+        android:textStyle="bold"
+        android:textSize="12sp"/>
+
+    <EditText
+        android:id="@+id/etEditKode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Contoh: BRG001"
+        android:inputType="textCapCharacters"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nama Barang"
+        android:textStyle="bold"
+        android:textSize="12sp"/>
+
+    <EditText
+        android:id="@+id/etEditNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Barang"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Satuan Barang"
+        android:textStyle="bold"
+        android:textSize="12sp"/>
+
+    <Spinner
+        android:id="@+id/spEditSatuanBarang"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="@drawable/bg_spinner_clean"
+        android:popupBackground="#FFFFFF"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Merk Barang (Opsional)"
+        android:textStyle="bold"
+        android:textSize="12sp"/>
+
+    <EditText
+        android:id="@+id/etEditMerk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Contoh: Mikrotik, TP-Link"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvLabelEditStok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stok Saat Ini"
+        android:textStyle="bold"
+        android:textSize="12sp"/>
+
+    <EditText
+        android:id="@+id/etEditStok"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Jumlah Stok"
+        android:inputType="number"
+        android:layout_marginBottom="12dp"/>
+
+    <ImageView
+        android:id="@+id/ivEditPreviewBarang"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center_horizontal"
+        android:scaleType="centerCrop"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnEditFotoBarang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="Ganti Foto Barang"
+        android:drawableStart="@drawable/ic_gallery"
+        android:drawablePadding="6dp"
+        android:backgroundTint="#6C757D"
+        android:layout_marginBottom="12dp" />
+
+</LinearLayout>

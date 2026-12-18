@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Header & Tombol Cetak PDF -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Histori Barang Masuk &amp; Keluar"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary" />
+
+        <Button
+            android:id="@+id/btnCetakPdf"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:text="Cetak PDF"
+            android:textSize="12sp"
+            android:backgroundTint="@color/primary_blue"
+            android:textColor="@android:color/white"
+            android:paddingHorizontal="12dp" />
+    </LinearLayout>
+
+    <!-- Filter -->
+    <RadioGroup
+        android:id="@+id/rgFilterLaporan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="8dp">
+
+        <RadioButton
+            android:id="@+id/rbLapSemua"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Semua"
+            android:checked="true"
+            android:layout_marginEnd="12dp" />
+
+        <RadioButton
+            android:id="@+id/rbLapMasuk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Barang Masuk"
+            android:layout_marginEnd="12dp" />
+
+        <RadioButton
+            android:id="@+id/rbLapKeluar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Barang Keluar" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/tvLaporanKosong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Belum ada data histori transaksi"
+        android:gravity="center"
+        android:padding="24dp"
+        android:textColor="@color/text_secondary"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLaporan"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
